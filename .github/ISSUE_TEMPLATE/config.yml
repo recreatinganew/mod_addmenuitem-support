@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Purchase RCA AddMenuItem (Pro)
+    url: https://recreatinganew.com/addmenuitem
+    about: Buy a license to download the extension and receive automatic updates.
+  - name: Priority Support (License Holders)
+    url: mailto:support@recreatinganew.com
+    about: Email support for customers. Include your license key and Joomla/PHP version.
+  - name: Documentation
+    url: https://recreatinganew.com/addmenuitem/docs
+    about: Installation, configuration, and usage guides.
